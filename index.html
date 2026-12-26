@@ -184,7 +184,6 @@ img,svg{max-width:100%}
   font-size:clamp(2.5rem,14vw,10.5rem);line-height:.9;
   display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
   letter-spacing:0;
-  filter:drop-shadow(0 .05em .08em rgba(5,2,18,.35));
 }
 .mega.hop{animation:hopAnim .52s var(--ease-pop)}
 @keyframes hopAnim{
@@ -492,11 +491,11 @@ img,svg{max-width:100%}
 
 .qr{flex:none;display:flex;flex-direction:column;align-items:center;gap:5px}
 .qr svg{
-  display:block;width:clamp(62px,11vw,86px);height:auto;
-  border:2px solid var(--ink);border-radius:6px;background:#fff;padding:4px;
+  display:block;width:clamp(88px,14.5vw,108px);height:auto;aspect-ratio:1/1;
+  border:2px solid var(--ink);border-radius:7px;background:#fff;padding:2px;
   box-shadow:3px 3px 0 rgba(18,11,46,.55);
 }
-.qr span{font-size:10.5px;font-weight:800;color:#6b6285;line-height:1.4;text-align:center}
+.qr span{font-size:11px;font-weight:800;color:#6b6285;line-height:1.45;text-align:center;white-space:nowrap}
 
 .cert-seal{
   position:absolute;z-index:2;pointer-events:none;
@@ -591,14 +590,14 @@ img,svg{max-width:100%}
   .ticker{padding:7px 0}
   .ring-wrap{width:112vmin}
   .ring-b{width:84vmin}
-  .fl{font-size:calc(clamp(20px,6vw,34px) * var(--s,1))}
+  .fl{font-size:calc(clamp(20px,6vw,34px) * var(--s,1));filter:none}
   .badge-cert{top:-.5em;right:-2px;font-size:11px;padding:.3em .55em;border-width:2.5px;box-shadow:3px 3px 0 var(--ink)}
   .danmu-layer span{font-size:12px}
   .cert{padding-left:20px;padding-right:20px}
   .cert-list{gap:9px 10px}
   .cert-seal{right:8px;top:34%;width:88px}
   .cert-foot{gap:10px}
-  .qr svg{width:64px}
+  .qr svg{width:88px}
   .sign span{font-size:24px}
   .toast{bottom:74px}
   .stat-tag{font-size:11.5px}
@@ -828,37 +827,8 @@ img,svg{max-width:100%}
             <small>（含正在看手机的你）</small>
           </div>
           <div class="qr">
-            <svg viewBox="0 0 21 21" shape-rendering="crispEdges" aria-hidden="true">
-              <defs>
-                <pattern id="qrPat" width="4" height="4" patternUnits="userSpaceOnUse">
-                  <rect width="4" height="4" fill="#fff"/>
-                  <rect width="1" height="1" fill="#140f2b"/>
-                  <rect x="2" width="1" height="1" fill="#140f2b"/>
-                  <rect x="1" y="1" width="1" height="1" fill="#140f2b"/>
-                  <rect x="3" y="1" width="1" height="1" fill="#140f2b"/>
-                  <rect y="2" width="1" height="1" fill="#140f2b"/>
-                  <rect x="2" y="2" width="2" height="1" fill="#140f2b"/>
-                  <rect x="1" y="3" width="1" height="1" fill="#140f2b"/>
-                </pattern>
-              </defs>
-              <rect width="21" height="21" fill="url(#qrPat)"/>
-              <g>
-                <rect x="0" y="0" width="7" height="7" fill="#fff"/>
-                <rect x="0.5" y="0.5" width="6" height="6" fill="none" stroke="#140f2b" stroke-width="1"/>
-                <rect x="2" y="2" width="3" height="3" fill="#140f2b"/>
-                <rect x="14" y="0" width="7" height="7" fill="#fff"/>
-                <rect x="14.5" y="0.5" width="6" height="6" fill="none" stroke="#140f2b" stroke-width="1"/>
-                <rect x="16" y="2" width="3" height="3" fill="#140f2b"/>
-                <rect x="0" y="14" width="7" height="7" fill="#fff"/>
-                <rect x="0.5" y="14.5" width="6" height="6" fill="none" stroke="#140f2b" stroke-width="1"/>
-                <rect x="2" y="16" width="3" height="3" fill="#140f2b"/>
-              </g>
-              <rect x="8" y="8" width="5" height="5" fill="#fff"/>
-              <rect x="9" y="9" width="3" height="1" fill="#ff2e88"/>
-              <rect x="9" y="10" width="3" height="1" fill="#ffe600"/>
-              <rect x="9" y="11" width="3" height="1" fill="#18e0ff"/>
-            </svg>
-            <span>扫码查看<br>结果还是 gay</span>
+            <svg viewBox="0 0 37 37" shape-rendering="crispEdges" role="img" aria-label="扫码打开本页二维码"><rect width="37" height="37" fill="#fff"/><path fill="#120b2e" d="M4 4h7v1h-7zM13 4h3v1h-3zM19 4h5v1h-5zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h2v1h-2zM21 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h5v1h-5zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM15 7h1v1h-1zM21 7h1v1h-1zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h4v1h-4zM21 8h1v1h-1zM23 8h2v1h-2zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h9v1h-9zM22 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM12 11h2v1h-2zM16 11h2v1h-2zM20 11h1v1h-1zM22 11h3v1h-3zM4 12h1v1h-1zM6 12h5v1h-5zM14 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM21 12h1v1h-1zM24 12h1v1h-1zM26 12h5v1h-5zM4 13h1v1h-1zM7 13h3v1h-3zM12 13h3v1h-3zM16 13h1v1h-1zM21 13h3v1h-3zM26 13h1v1h-1zM28 13h1v1h-1zM32 13h1v1h-1zM4 14h4v1h-4zM10 14h2v1h-2zM13 14h1v1h-1zM16 14h1v1h-1zM19 14h3v1h-3zM25 14h1v1h-1zM27 14h2v1h-2zM6 15h1v1h-1zM8 15h1v1h-1zM12 15h4v1h-4zM18 15h2v1h-2zM22 15h1v1h-1zM24 15h4v1h-4zM29 15h1v1h-1zM31 15h1v1h-1zM6 16h1v1h-1zM8 16h3v1h-3zM12 16h1v1h-1zM14 16h3v1h-3zM20 16h3v1h-3zM24 16h1v1h-1zM29 16h2v1h-2zM6 17h1v1h-1zM11 17h1v1h-1zM15 17h4v1h-4zM20 17h5v1h-5zM26 17h1v1h-1zM28 17h1v1h-1zM32 17h1v1h-1zM4 18h1v1h-1zM6 18h2v1h-2zM10 18h5v1h-5zM17 18h4v1h-4zM24 18h2v1h-2zM27 18h4v1h-4zM7 19h3v1h-3zM12 19h1v1h-1zM14 19h4v1h-4zM19 19h1v1h-1zM23 19h1v1h-1zM25 19h3v1h-3zM31 19h1v1h-1zM7 20h2v1h-2zM10 20h2v1h-2zM16 20h1v1h-1zM18 20h2v1h-2zM21 20h3v1h-3zM29 20h2v1h-2zM4 21h2v1h-2zM8 21h1v1h-1zM11 21h1v1h-1zM13 21h4v1h-4zM20 21h5v1h-5zM26 21h1v1h-1zM28 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM9 22h4v1h-4zM15 22h2v1h-2zM19 22h2v1h-2zM25 22h1v1h-1zM30 22h1v1h-1zM4 23h1v1h-1zM6 23h4v1h-4zM12 23h1v1h-1zM14 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM25 23h3v1h-3zM31 23h1v1h-1zM4 24h1v1h-1zM7 24h1v1h-1zM10 24h2v1h-2zM15 24h1v1h-1zM19 24h1v1h-1zM21 24h2v1h-2zM24 24h5v1h-5zM30 24h3v1h-3zM12 25h1v1h-1zM17 25h2v1h-2zM20 25h1v1h-1zM23 25h2v1h-2zM28 25h5v1h-5zM4 26h7v1h-7zM14 26h2v1h-2zM17 26h3v1h-3zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h3v1h-3zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h2v1h-2zM15 27h3v1h-3zM20 27h1v1h-1zM22 27h3v1h-3zM28 27h1v1h-1zM32 27h1v1h-1zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM12 28h1v1h-1zM15 28h1v1h-1zM18 28h1v1h-1zM21 28h1v1h-1zM24 28h5v1h-5zM30 28h2v1h-2zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h2v1h-2zM16 29h2v1h-2zM21 29h2v1h-2zM29 29h4v1h-4zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h1v1h-1zM15 30h2v1h-2zM19 30h1v1h-1zM22 30h2v1h-2zM26 30h6v1h-6zM4 31h1v1h-1zM10 31h1v1h-1zM14 31h1v1h-1zM18 31h1v1h-1zM20 31h1v1h-1zM23 31h2v1h-2zM28 31h2v1h-2zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h1v1h-1zM14 32h1v1h-1zM16 32h2v1h-2zM19 32h3v1h-3zM25 32h2v1h-2zM29 32h2v1h-2z"/></svg>
+            <span>扫码直达本页<br>结果还是 gay</span>
           </div>
         </div>
 
@@ -959,11 +929,12 @@ img,svg{max-width:100%}
   var W = 0, H = 0, dpr = 1;
   var pieces = [];
   var running = false;
+  var lastBurstAt = 0;
   var COLORS = ['#ff2e88', '#ff8a1f', '#ffe600', '#a8ff3e', '#18e0ff', '#7b2dff', '#ff6ad5', '#ffffff'];
 
   function fitCanvas(){
     if(!cvs) return;
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    dpr = Math.min(window.devicePixelRatio || 1, 1.5); // 手机高 DPR 降采样，彩带不缺清晰度但省一半像素
     W = window.innerWidth;
     H = window.innerHeight;
     canvas.width = Math.round(W * dpr);
@@ -979,24 +950,30 @@ img,svg{max-width:100%}
 
   function burst(x, y, n, power){
     if(!cvs || reduced) return;
-    n = n || 60;
+    var now = Date.now();
+    if(now - lastBurstAt < 160) return; // 连点节流：不让彩带叠加成卡顿
+    lastBurstAt = now;
+    var mobile = W < 760;
+    n = n || (mobile ? 30 : 46);
+    if(mobile) n = Math.min(n, 32);
+    else n = Math.min(n, 52);
     power = power || 1;
     for(var i = 0; i < n; i++){
       var a = Math.random() * Math.PI * 2;
-      var sp = (Math.random() * 9 + 3.5) * power;
+      var sp = (Math.random() * 8.5 + 3.2) * power;
       pieces.push({
         x: x, y: y,
         vx: Math.cos(a) * sp,
-        vy: Math.sin(a) * sp - 4.2,
-        w: 6 + Math.random() * 7,
-        h: 9 + Math.random() * 9,
+        vy: Math.sin(a) * sp - 4,
+        w: 5 + Math.random() * 5,
+        h: 7 + Math.random() * 7,
         rot: Math.random() * Math.PI * 2,
         vr: (Math.random() - 0.5) * 0.34,
         c: COLORS[(Math.random() * COLORS.length) | 0],
         life: 1
       });
     }
-    if(pieces.length > 520) pieces.splice(0, pieces.length - 520);
+    if(pieces.length > 140) pieces.splice(0, pieces.length - 140);
     if(!running){
       running = true;
       window.requestAnimationFrame(tick);
@@ -1008,20 +985,20 @@ img,svg{max-width:100%}
     cvs.clearRect(0, 0, W, H);
     for(var i = pieces.length - 1; i >= 0; i--){
       var p = pieces[i];
-      p.vy += 0.42;
+      p.vy += 0.4;
       p.vx *= 0.985;
       p.x += p.vx;
       p.y += p.vy;
       p.rot += p.vr;
-      p.life -= 0.0062;
-      if(p.y > H + 46 || p.life <= 0){
+      p.life -= 0.0095;
+      if(p.y > H + 40 || p.life <= 0){
         pieces.splice(i, 1);
         continue;
       }
       cvs.save();
       cvs.translate(p.x, p.y);
       cvs.rotate(p.rot);
-      cvs.globalAlpha = Math.max(0, Math.min(1, p.life * 1.7));
+      cvs.globalAlpha = Math.max(0, Math.min(1, p.life * 1.9));
       cvs.fillStyle = p.c;
       cvs.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
       cvs.restore();
@@ -1446,9 +1423,7 @@ img,svg{max-width:100%}
       var r = yesBtn.getBoundingClientRect();
       var cx = r.left + r.width / 2;
       var cy = r.top + r.height / 2;
-      burst(cx, cy, 92, 1);
-      burst(cx - Math.min(120, W * 0.22), cy + 18, 34, 0.85);
-      burst(cx + Math.min(120, W * 0.22), cy + 18, 34, 0.85);
+      burst(cx, cy, W < 760 ? 30 : 48, 0.95);
     }
     // 真实投票：每点一次都写入「已信」计数器 +1，可重复点（不注水、不设每浏览器限制）
     counterCtl.vote('believe').then(function(res){
@@ -1509,7 +1484,7 @@ img,svg{max-width:100%}
       var rect = titleWrap.getBoundingClientRect();
       var x = e.clientX || (rect.left + rect.width / 2);
       var y = e.clientY || (rect.top + rect.height / 2);
-      burst(x, y, 14, 0.72);
+      burst(x, y, W < 760 ? 6 : 9, 0.65);
     });
   }
 
