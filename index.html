@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>小翰呈是gay｜官方认证</title>
+<meta name="description" content="宇宙整活委员会特别公告：经全体好友 10086 票一致通过，官方认证——小翰呈是gay。">
+<meta name="theme-color" content="#2a0a85">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="小翰呈是gay｜官方认证">
+<meta property="og:description" content="宇宙整活委员会特别公告：经全体好友 10086 票一致通过，官方认证——小翰呈是gay。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%88%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.className += ' js';</script>
+<style>
+/* ============================================================
+   小翰呈是gay · 官方认证（朋友间整活娱乐页）
+   ============================================================ */
+:root{
+  --ink:#120b2e;
+  --paper:#fffaf0;
+  --pink:#ff2e88;
+  --hotpink:#ff6ad5;
+  --orange:#ff8a1f;
+  --yellow:#ffe600;
+  --lime:#a8ff3e;
+  --cyan:#18e0ff;
+  --purple:#7b2dff;
+  --deep:#0b0520;
+  --font:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Noto Sans SC","Heiti SC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --comic:"Arial Black","Arial Bold",Impact,"Haettenschweiler","PingFang SC","Microsoft YaHei",sans-serif;
+  --ease-pop:cubic-bezier(.2,1.4,.35,1);
+  --ease-out:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px}
+body{
+  margin:0;min-height:100vh;background:var(--deep);color:#fff;
+  font-family:var(--font);line-height:1.5;font-weight:500;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+@supports (overflow:clip){body{overflow-x:clip}}
+::selection{background:var(--yellow);color:var(--ink)}
+button{font-family:inherit}
+img,svg{max-width:100%}
+
+/* ---------------- 顶部滚动公告条 ---------------- */
+.ticker{
+  position:fixed;top:0;left:0;right:0;z-index:60;
+  background:#0e0824;color:var(--yellow);overflow:hidden;
+  font-weight:900;letter-spacing:.06em;font-size:clamp(12.5px,2.1vw,15px);
+  padding:9px 0;border-bottom:2px solid rgba(255,230,0,.35);
+}
+.ticker::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:4px;
+  background:linear-gradient(90deg,#ff2e88,#ff8a1f,#ffe600,#a8ff3e,#18e0ff,#7b2dff,#ff2e88);
+}
+.ticker-track{display:flex;width:max-content;animation:tickerScroll 40s linear infinite;will-change:transform}
+.ticker-group{display:flex;align-items:center;gap:2.6em;padding-right:2.6em;white-space:nowrap}
+.ticker-group span{flex:none}
+.ticker-group .hot{color:#ff6ad5}
+@keyframes tickerScroll{to{transform:translate3d(-50%,0,0)}}
+
+/* ---------------- 主舞台 ---------------- */
+.hero{
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:100vh;min-height:100svh;
+  display:flex;align-items:center;justify-content:center;
+  padding:clamp(86px,13vh,120px) 16px clamp(64px,10vh,104px);
+  background:radial-gradient(120% 85% at 50% 32%,#6a2cff 0%,#4a14cf 26%,#2a0a85 54%,#150742 82%,#0d0429 100%);
+}
+/* 旋转放射光线 */
+.hero::before{
+  content:"";position:absolute;inset:-65%;z-index:-3;pointer-events:none;
+  background:repeating-conic-gradient(from 0deg at 50% 50%,
+    rgba(255,230,0,.16) 0deg 5deg,
+    rgba(255,255,255,0) 5deg 14deg,
+    rgba(24,224,255,.12) 14deg 19deg,
+    rgba(255,255,255,0) 19deg 30deg);
+  animation:spinSlow 90s linear infinite;
+}
+/* 暗角 */
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse 78% 70% at 50% 46%,rgba(0,0,0,0) 48%,rgba(7,3,24,.55) 100%);
+}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+
+.dots{
+  position:absolute;inset:-40px;z-index:-3;pointer-events:none;opacity:.34;
+  background-image:radial-gradient(rgba(255,255,255,.3) 2px,transparent 2.6px);
+  background-size:30px 30px;
+  animation:dotsMove 14s linear infinite;
+}
+@keyframes dotsMove{from{transform:translate3d(0,0,0)}to{transform:translate3d(30px,30px,0)}}
+
+/* 旋转弹幕圆环（SVG 环形文字） */
+.ring-wrap{
+  position:absolute;left:50%;top:50%;width:min(106vmin,880px);aspect-ratio:1/1;
+  transform:translate(-50%,-50%);z-index:-2;pointer-events:none;
+}
+.ring-wrap svg{display:block;width:100%;height:100%;overflow:visible;will-change:transform}
+.ring-a svg{animation:spin 36s linear infinite}
+.ring-b{width:min(82vmin,660px)}
+.ring-b svg{animation:spin 26s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring-text{
+  font-family:var(--font);font-weight:900;letter-spacing:0;
+  paint-order:stroke fill;stroke:rgba(10,4,30,.6);stroke-width:1.8px;
+}
+.ring-a .ring-text{fill:var(--yellow);font-size:31px}
+.ring-b .ring-text{fill:#ff8ee8;font-size:23px}
+
+/* 漂浮贴纸 */
+.floaties{
+  position:absolute;inset:0;z-index:-1;pointer-events:none;
+  transform:translate3d(calc(var(--mx,0) * 22px),calc(var(--my,0) * 16px),0);
+  transition:transform .6s var(--ease-out);
+}
+.fl{
+  position:absolute;left:var(--x);top:var(--y);line-height:1;
+  font-size:calc(clamp(24px,4.4vw,46px) * var(--s,1));
+  filter:drop-shadow(0 5px 0 rgba(8,3,25,.42));
+  animation:floaty var(--dur,5.6s) ease-in-out var(--d,0s) infinite alternate;
+  user-select:none;-webkit-user-select:none;
+}
+@keyframes floaty{
+  from{transform:translate3d(0,0,0) rotate(-8deg)}
+  to{transform:translate3d(0,-22px,0) rotate(9deg)}
+}
+
+/* 横向弹幕 */
+.danmu-layer{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+.danmu-layer span{
+  position:absolute;top:var(--top);left:100%;white-space:nowrap;
+  font-weight:900;font-size:clamp(13px,2.2vw,18px);color:var(--col,#fff);
+  -webkit-text-stroke:.14em var(--ink);paint-order:stroke fill;
+  text-shadow:0 3px 0 rgba(0,0,0,.3);opacity:.95;
+  animation:danmu var(--dur,16s) linear var(--delay,0s) infinite;will-change:transform;
+}
+@keyframes danmu{from{transform:translate3d(0,0,0)}to{transform:translate3d(calc(-100vw - 100%),0,0)}}
+
+/* ---------------- Hero 内容 ---------------- */
+.hero-inner{
+  position:relative;z-index:2;width:100%;max-width:1100px;min-width:0;margin-inline:auto;
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  animation:heroIn .75s var(--ease-out) both;
+}
+@keyframes heroIn{from{opacity:0;transform:translate3d(0,26px,0)}to{opacity:1;transform:none}}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.55em;
+  padding:.48em 1.05em .48em .9em;
+  background:rgba(12,6,32,.8);border:2px solid rgba(255,230,0,.9);color:var(--yellow);
+  border-radius:999px;font-weight:800;font-size:clamp(11.5px,2.1vw,14px);letter-spacing:.08em;
+  box-shadow:0 4px 0 rgba(0,0,0,.38);white-space:nowrap;
+  margin-bottom:clamp(10px,2.2vh,20px);
+}
+.live-dot{
+  flex:none;width:.62em;height:.62em;border-radius:50%;background:#ff3b5c;
+  animation:pulse 1.6s ease-out infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(255,59,92,.65)}
+  70%{box-shadow:0 0 0 .55em rgba(255,59,92,0)}
+  100%{box-shadow:0 0 0 0 rgba(255,59,92,0)}
+}
+
+.title-wrap{
+  position:relative;width:100%;padding:.16em 0 .12em;
+  cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;
+}
+.mega{
+  font-family:var(--comic);font-weight:900;margin:0;
+  font-size:clamp(2.5rem,13.2vw,10.5rem);line-height:.9;
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
+  letter-spacing:0;
+  filter:drop-shadow(0 .05em .08em rgba(5,2,18,.35));
+}
+.mega.hop{animation:hopAnim .52s var(--ease-pop)}
+@keyframes hopAnim{
+  0%{transform:translateY(0) scale(1)}
+  35%{transform:translateY(-.08em) scale(1.05) rotate(-1.3deg)}
+  65%{transform:translateY(0) scale(.985) rotate(1deg)}
+  100%{transform:translateY(0) scale(1)}
+}
+.ch{
+  display:inline-block;position:relative;color:var(--c,#ffe600);
+  padding:0 .015em;
+  -webkit-text-stroke:.055em var(--ink);paint-order:stroke fill;
+  text-shadow:.045em .06em 0 var(--ink),.095em .125em 0 rgba(5,2,18,.35);
+  transform-origin:50% 85%;
+  --d:0s;
+  animation:chIn .55s var(--ease-pop) var(--d) both,
+            chBob 2.7s ease-in-out calc(.7s + var(--d)) infinite;
+}
+.ch.en{font-size:1.02em;letter-spacing:-.02em}
+.ch:nth-child(1){--d:0s}
+.ch:nth-child(2){--d:.08s}
+.ch:nth-child(3){--d:.16s}
+.ch:nth-child(4){--d:.24s}
+.ch:nth-child(5){--d:.32s}
+.ch:nth-child(6){--d:.4s}
+.ch:nth-child(7){--d:.48s}
+@keyframes chIn{
+  0%{opacity:0;transform:translateY(.45em) scale(.4) rotate(-14deg)}
+  70%{opacity:1;transform:translateY(-.05em) scale(1.07) rotate(3deg)}
+  100%{opacity:1;transform:none}
+}
+@keyframes chBob{
+  0%,100%{transform:translateY(0) rotate(-1.8deg)}
+  50%{transform:translateY(-.055em) rotate(2deg)}
+}
+
+/* 小贴纸徽章 */
+.badge-cert{
+  position:absolute;z-index:3;top:-.1em;right:clamp(0px,4%,72px);
+  display:inline-flex;align-items:center;gap:.3em;white-space:nowrap;
+  background:var(--lime);color:var(--ink);border:3px solid var(--ink);border-radius:10px;
+  padding:.34em .66em;font-weight:900;font-size:clamp(11px,1.7vw,17px);letter-spacing:.02em;
+  box-shadow:4px 4px 0 var(--ink);
+  animation:badgeWiggle 3.8s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes badgeWiggle{
+  0%,100%{transform:rotate(9deg) translateY(0)}
+  50%{transform:rotate(5deg) translateY(-5px)}
+}
+
+.lede{
+  margin:.35em auto 1.5em;max-width:27em;
+  font-size:clamp(14.5px,2.7vw,20px);font-weight:700;line-height:1.6;
+  color:rgba(255,255,255,.94);text-shadow:0 2px 0 rgba(0,0,0,.4);
+  text-wrap:balance;
+}
+.lede b{
+  color:var(--yellow);font-weight:900;font-size:1.18em;padding:0 .1em;
+  -webkit-text-stroke:.05em var(--ink);paint-order:stroke fill;
+  display:inline-block;
+}
+
+.hero-cta{display:flex;flex-direction:column;align-items:center;gap:clamp(9px,1.7vh,13px)}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 14px}
+
+/* 真实投票票数：已信 / 嘴硬 */
+.tally{
+  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.25em .6em;
+  font-size:clamp(12px,2.1vw,13.5px);font-weight:800;line-height:1.5;
+  color:rgba(255,255,255,.94);text-shadow:0 2px 0 rgba(0,0,0,.4);
+}
+.tally b{
+  display:inline-block;font-family:var(--comic);font-size:1.32em;line-height:1;
+  padding:0 .1em;vertical-align:-.07em;
+  -webkit-text-stroke:.055em var(--ink);paint-order:stroke fill;
+}
+.tally-yes b{color:var(--lime)}
+.tally-no b{color:var(--yellow)}
+.tally b.bump{animation:bump .36s var(--ease-pop)}
+.tally-sep{opacity:.45}
+
+.btn{
+  position:relative;-webkit-appearance:none;appearance:none;
+  display:inline-flex;align-items:center;justify-content:center;gap:.45em;
+  border:3px solid var(--ink);border-radius:999px;cursor:pointer;
+  font-weight:900;font-size:clamp(15px,2.7vw,19px);line-height:1.2;
+  padding:.82em 1.45em;text-decoration:none;white-space:nowrap;
+  color:var(--ink);background:var(--yellow);box-shadow:0 6px 0 var(--ink);
+  transition:transform .12s ease,box-shadow .12s ease,filter .15s ease,background .15s ease;
+  user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;
+}
+.btn:hover{transform:translateY(-2px) rotate(-1deg);box-shadow:0 8px 0 var(--ink);filter:brightness(1.04)}
+.btn:active{transform:translateY(4px) rotate(0deg);box-shadow:0 2px 0 var(--ink);filter:brightness(.98)}
+.btn:focus-visible{outline:4px solid #fff;outline-offset:4px}
+.btn--no{
+  background:rgba(255,255,255,.12);color:#fff;border-color:#fff;
+  box-shadow:0 6px 0 rgba(6,2,20,.62);
+}
+.btn--no:hover{background:rgba(255,255,255,.2);box-shadow:0 8px 0 rgba(6,2,20,.62)}
+.btn--no:active{box-shadow:0 2px 0 rgba(6,2,20,.62)}
+
+.cert-link{
+  color:#fff;font-weight:800;font-size:clamp(13px,2vw,15px);letter-spacing:.02em;
+  text-decoration:underline wavy var(--yellow);text-underline-offset:5px;text-decoration-thickness:2px;
+  padding:.25em .5em;border-radius:8px;transition:color .15s,transform .15s;
+}
+.cert-link:hover{color:var(--yellow);transform:translateY(-1px)}
+.cert-link:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.witness{
+  display:inline-block;margin-top:clamp(18px,3.2vh,28px);
+  padding:.42em 1.15em;border-radius:999px;
+  border:2px dashed rgba(255,255,255,.45);background:rgba(9,4,28,.32);
+  font-size:clamp(12.5px,2.1vw,14.5px);font-weight:700;color:rgba(255,255,255,.92);
+}
+.witness b{
+  display:inline-block;min-width:1.05em;text-align:center;
+  font-family:var(--comic);font-size:1.5em;line-height:1;
+  color:var(--yellow);padding:0 .12em;vertical-align:-.08em;
+  -webkit-text-stroke:.07em var(--ink);paint-order:stroke fill;
+}
+.witness b.bump{animation:bump .36s var(--ease-pop)}
+.witness-flag{
+  display:inline-block;margin-right:.55em;padding:.08em .6em;
+  border-radius:999px;background:var(--lime);color:var(--ink);
+  font-size:.78em;font-weight:900;letter-spacing:.04em;line-height:1.55;
+  vertical-align:.16em;white-space:nowrap;
+}
+@keyframes bump{0%{transform:scale(1)}45%{transform:scale(1.38) rotate(-5deg)}100%{transform:scale(1)}}
+
+.hero.shake .hero-inner{animation:shakeX .5s cubic-bezier(.36,.07,.19,.97) both}
+@keyframes shakeX{
+  0%,100%{transform:translate3d(0,0,0)}
+  10%,90%{transform:translate3d(-3px,0,0) rotate(-.3deg)}
+  20%,80%{transform:translate3d(5px,0,0) rotate(.35deg)}
+  30%,50%,70%{transform:translate3d(-7px,0,0) rotate(-.5deg)}
+  40%,60%{transform:translate3d(7px,0,0) rotate(.5deg)}
+}
+
+/* ---------------- 数据卡片区 ---------------- */
+.stats{
+  position:relative;overflow:hidden;scroll-margin-top:64px;
+  padding:clamp(56px,9vw,100px) 18px clamp(46px,7vw,76px);
+  background:radial-gradient(90% 70% at 50% 0%,#2a0f77 0%,rgba(26,11,68,0) 70%),#120a33;
+}
+.stats::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(120deg,rgba(255,255,255,.035) 0 14px,transparent 14px 28px);
+}
+.stats-inner{position:relative;max-width:1080px;margin:0 auto}
+.stats-head{text-align:center;margin-bottom:clamp(28px,5vw,46px)}
+.kicker{
+  display:inline-block;padding:.42em 1em;border-radius:999px;
+  background:rgba(255,230,0,.12);border:1.5px solid rgba(255,230,0,.55);color:var(--yellow);
+  font-weight:800;font-size:clamp(12px,2vw,13.5px);letter-spacing:.1em;
+}
+.stats-head h2{
+  font-family:var(--comic);font-weight:900;margin:.32em 0 0;
+  font-size:clamp(2rem,5.6vw,3.5rem);line-height:1.1;color:var(--yellow);
+  -webkit-text-stroke:.035em var(--ink);paint-order:stroke fill;
+  text-shadow:.045em .055em 0 var(--ink);
+  display:inline-block;transform:rotate(-1.2deg);
+}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.6vw,28px);align-items:stretch}
+
+.stat-card{
+  position:relative;height:100%;display:flex;flex-direction:column;align-items:flex-start;
+  background:var(--bg);color:var(--fg,var(--ink));
+  border:4px solid var(--ink);border-radius:24px;
+  padding:clamp(20px,2.6vw,28px) clamp(18px,2.6vw,26px) clamp(18px,2.4vw,24px);
+  box-shadow:9px 9px 0 var(--ink);
+  transform:rotate(var(--tilt,0deg));
+  transition:transform .28s var(--ease-pop),box-shadow .28s var(--ease-pop);
+  overflow:hidden;
+}
+.stat-card::after{
+  content:"";position:absolute;right:-34px;top:-34px;width:118px;height:118px;border-radius:50%;
+  background:rgba(255,255,255,.32);pointer-events:none;
+}
+.stat-card:hover{transform:rotate(0deg) translateY(-7px) scale(1.022);box-shadow:12px 15px 0 var(--ink);z-index:1}
+.stat-icon{
+  flex:none;display:grid;place-items:center;width:2.28em;height:2.28em;
+  font-size:clamp(26px,3.6vw,34px);line-height:1;
+  background:#fff;border:3px solid var(--ink);border-radius:50%;
+  box-shadow:3px 3px 0 var(--ink);margin-bottom:.55em;position:relative;z-index:1;
+}
+.stat-k{
+  font-weight:900;font-size:clamp(13.5px,2.1vw,16px);letter-spacing:.1em;
+  opacity:.86;position:relative;z-index:1;
+}
+.stat-v{
+  font-family:var(--comic);font-weight:900;line-height:.95;
+  font-size:clamp(2.5rem,5.2vw,3.7rem);margin:.12em 0 .18em;
+  color:var(--fg,var(--ink));
+  text-shadow:.045em .05em 0 rgba(255,255,255,.65);
+  position:relative;z-index:1;
+}
+.stat-card p{
+  margin:0 0 1em;font-size:clamp(13.5px,1.9vw,15.5px);line-height:1.65;font-weight:700;
+  position:relative;z-index:1;
+}
+.stat-tag{
+  margin-top:auto;display:inline-block;padding:.34em .88em;border-radius:999px;
+  background:var(--ink);color:#fff;font-weight:800;font-size:12px;letter-spacing:.06em;
+  position:relative;z-index:1;transform:rotate(-2.5deg);
+}
+
+/* 滚动进入动效（用独立 translate 属性，避免覆盖 rotate） */
+.reveal{transition:opacity .6s ease,translate .6s var(--ease-out)}
+.reveal.pre{opacity:0;translate:0 30px}
+.reveal.in{opacity:1;translate:0 0}
+
+/* ---------------- 证书区 ---------------- */
+.cert-section{
+  position:relative;overflow:hidden;scroll-margin-top:64px;
+  padding:clamp(44px,8vw,96px) 20px clamp(74px,10vw,120px);
+  background:radial-gradient(95% 75% at 50% 0%,#2f1185 0%,#180a45 52%,#0d0429 100%);
+}
+.cert-section::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1.6px,transparent 2.2px);
+  background-size:26px 26px;
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent);
+  mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent);
+}
+.cert-wrap{position:relative;max-width:750px;margin:0 auto}
+.cert{
+  position:relative;overflow:hidden;
+  background:var(--paper);color:#2a2146;
+  border:5px solid var(--ink);border-radius:16px;
+  padding:clamp(32px,5.2vw,48px) clamp(20px,5vw,48px) clamp(26px,4.4vw,40px);
+  box-shadow:14px 14px 0 rgba(6,2,20,.8);
+  transform:rotate(-.9deg);
+  transition:transform .45s var(--ease-out),box-shadow .45s var(--ease-out);
+}
+.cert:hover{transform:rotate(0deg) translateY(-4px);box-shadow:16px 18px 0 rgba(6,2,20,.8)}
+.cert::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:12px;
+  background:linear-gradient(90deg,#ff2e88,#ff8a1f,#ffe600,#a8ff3e,#18e0ff,#7b2dff,#ff2e88);
+  background-size:200% 100%;
+  animation:rainbowFlow 7s linear infinite;
+}
+.cert::after{
+  content:"";position:absolute;left:14px;right:14px;top:26px;bottom:14px;
+  border:2px dashed rgba(42,33,70,.22);border-radius:9px;pointer-events:none;
+}
+@keyframes rainbowFlow{to{background-position:200% 0}}
+
+.cert-head{position:relative;z-index:1;text-align:center;margin:4px 0 clamp(14px,2.6vw,20px)}
+.cert-mini{
+  display:inline-block;font-family:var(--comic);font-weight:900;
+  font-size:clamp(10px,1.6vw,12px);letter-spacing:.24em;color:#7b2dff;
+  border-bottom:2px solid currentColor;padding-bottom:3px;
+}
+.cert-head h2{
+  font-family:var(--comic);font-weight:900;margin:.32em 0 0;
+  font-size:clamp(1.65rem,5vw,2.6rem);line-height:1.18;color:#241c3d;letter-spacing:.01em;
+}
+.cert-head h2 em{
+  font-style:normal;color:#ff2e88;
+  -webkit-text-stroke:1.2px var(--ink);paint-order:stroke fill;
+  text-shadow:2.5px 2.5px 0 var(--ink);
+  padding:0 .08em;
+}
+.cert-text{
+  position:relative;z-index:1;margin:0 0 1.05em;
+  font-size:clamp(15px,2.3vw,18px);line-height:1.95;font-weight:600;
+}
+.cert-text strong{
+  font-weight:900;font-size:1.14em;color:#241c3d;padding:0 .14em;white-space:nowrap;
+  background:linear-gradient(transparent 60%,var(--yellow) 60%);
+}
+.cert-text mark{
+  background:var(--ink);color:var(--yellow);font-weight:900;
+  padding:.04em .42em;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone;
+}
+
+.cert-list{
+  list-style:none;margin:0 0 1.35em;padding:0;position:relative;z-index:1;
+  display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;
+}
+.cert-list li{
+  display:flex;flex-direction:column;gap:1px;
+  padding:.36em .75em;border-left:4px solid #ff2e88;border-radius:0 9px 9px 0;
+  background:rgba(18,11,46,.05);
+}
+.cert-list li:nth-child(2){border-left-color:#ff8a1f}
+.cert-list li:nth-child(3){border-left-color:#09b6e0}
+.cert-list li:nth-child(4){border-left-color:#7b2dff}
+.cert-list span{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:#776e93}
+.cert-list b{font-size:clamp(13px,3.5vw,16px);font-weight:900;color:#241c3d;line-height:1.4}
+.cert-list b.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:clamp(11.5px,3.2vw,15px);letter-spacing:.01em;white-space:nowrap}
+.cert-list b.date{white-space:nowrap}
+
+.cert-foot{
+  position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:space-between;
+  gap:14px;margin-top:clamp(6px,1.6vw,14px);
+}
+.sign{font-size:clamp(12.5px,1.9vw,15px);font-weight:700;color:#5a5178;line-height:1.7}
+.sign span{
+  display:inline-block;margin:0 .12em;padding:0 .18em .02em;
+  font-family:"Segoe Script","Bradley Hand","Kaiti SC","STKaiti","KaiTi",cursive;
+  font-size:clamp(20px,3.4vw,29px);font-weight:700;color:#241c3d;
+  border-bottom:2px solid #241c3d;transform:rotate(-2.5deg);
+}
+.sign small{display:block;margin-top:4px;font-size:11.5px;color:#8a82a3;font-weight:600}
+
+.qr{flex:none;display:flex;flex-direction:column;align-items:center;gap:5px}
+.qr svg{
+  display:block;width:clamp(62px,11vw,86px);height:auto;
+  border:2px solid var(--ink);border-radius:6px;background:#fff;padding:4px;
+  box-shadow:3px 3px 0 rgba(18,11,46,.55);
+}
+.qr span{font-size:10.5px;font-weight:800;color:#6b6285;line-height:1.4;text-align:center}
+
+.cert-seal{
+  position:absolute;z-index:2;pointer-events:none;
+  right:clamp(6px,2.8vw,34px);top:37%;
+  width:clamp(86px,16vw,132px);
+  color:#e11d48;opacity:.86;
+  transform:rotate(-14deg) scale(1);
+  mix-blend-mode:multiply;
+}
+.cert-seal svg{display:block;width:100%;height:auto}
+.cert-wrap.in .cert-seal{animation:stampIn .55s var(--ease-pop) .5s both}
+@keyframes stampIn{
+  0%{opacity:0;transform:rotate(6deg) scale(2.3)}
+  62%{opacity:.95;transform:rotate(-16deg) scale(.93)}
+  100%{opacity:.86;transform:rotate(-14deg) scale(1)}
+}
+
+.cert-note{
+  position:relative;z-index:1;margin:16px 0 0;padding-top:12px;
+  border-top:1px dashed rgba(42,33,70,.22);
+  font-size:11.5px;line-height:1.75;color:#8a82a3;font-weight:600;
+}
+
+/* ---------------- 页脚 ---------------- */
+.foot{position:relative;background:#0b0520;color:#c9c1e8;text-align:center}
+.rainbow-bar{
+  height:10px;
+  background:linear-gradient(90deg,#ff2e88,#ff8a1f,#ffe600,#a8ff3e,#18e0ff,#7b2dff,#ff2e88);
+  background-size:200% 100%;
+  animation:rainbowFlow 8s linear infinite;
+}
+.foot-inner{padding:clamp(28px,5vw,42px) 18px calc(clamp(38px,6vw,56px) + env(safe-area-inset-bottom,0px))}
+.foot p{margin:.45em 0;font-size:clamp(12.5px,2vw,14px);line-height:1.75}
+.foot .foot-big{font-weight:900;color:#fff;font-size:clamp(14px,2.4vw,17px);margin-bottom:.7em}
+.foot .domain{margin-top:1.1em;color:#fff;font-weight:800;letter-spacing:.02em}
+.foot .domain strong{color:var(--yellow);font-weight:900}
+.foot .foot-note{font-size:clamp(11.5px,1.8vw,12.5px);color:#8f87b0;margin-top:.15em}
+.puny{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;font-size:11px;color:#827aa3;word-break:break-all;margin-top:2px !important}
+
+/* ---------------- 固定 UI 与动效层 ---------------- */
+.sound-toggle{
+  position:fixed;z-index:100;
+  right:max(14px,env(safe-area-inset-right,0px));
+  bottom:max(14px,env(safe-area-inset-bottom,0px));
+  width:46px;height:46px;border-radius:50%;padding:0;
+  display:grid;place-items:center;cursor:pointer;
+  font-size:20px;line-height:1;
+  background:rgba(14,8,36,.88);color:#fff;border:2px solid #fff;
+  box-shadow:0 4px 0 rgba(0,0,0,.5);
+  transition:transform .12s ease,opacity .2s ease;-webkit-tap-highlight-color:transparent;
+}
+.sound-toggle:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.5)}
+.sound-toggle:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.sound-toggle[aria-pressed="false"]{opacity:.7}
+
+.toast{
+  position:fixed;left:50%;bottom:26px;z-index:95;
+  max-width:min(88vw,460px);padding:11px 20px;border-radius:999px;
+  background:var(--ink);color:#fff;border:2px solid var(--yellow);
+  font-weight:800;font-size:clamp(13px,2.1vw,15px);text-align:center;line-height:1.4;
+  box-shadow:0 6px 0 rgba(0,0,0,.45);
+  opacity:0;transform:translate(-50%,16px) scale(.94);pointer-events:none;
+  transition:opacity .25s ease,transform .3s var(--ease-pop);
+}
+.toast.show{opacity:1;transform:translate(-50%,0) scale(1)}
+
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:90;pointer-events:none}
+
+.pop-text{
+  position:fixed;z-index:88;white-space:nowrap;pointer-events:none;
+  font-weight:900;font-size:clamp(18px,3.4vw,25px);line-height:1;
+  -webkit-text-stroke:.13em var(--ink);paint-order:stroke fill;
+  text-shadow:0 3px 0 rgba(0,0,0,.38);
+  animation:popFloat 1.3s var(--ease-out) forwards;
+}
+@keyframes popFloat{
+  0%{opacity:0;transform:translate(-50%,-30%) scale(.55) rotate(-6deg)}
+  22%{opacity:1;transform:translate(-50%,-80%) scale(1.18) rotate(4deg)}
+  60%{opacity:1;transform:translate(-50%,-120%) scale(1) rotate(-2deg)}
+  100%{opacity:0;transform:translate(-50%,-210%) scale(.95) rotate(0)}
+}
+
+/* ---------------- 响应式 ---------------- */
+@media (max-width:820px){
+  .stats-grid{grid-template-columns:1fr;gap:20px;max-width:520px;margin:0 auto}
+  .stat-card{transform:rotate(var(--tilt,0deg))}
+  .stat-v{font-size:clamp(2.5rem,9vw,3.4rem)}
+  .stat-icon{font-size:30px}
+  .stats-head h2{transform:rotate(-1deg)}
+}
+@media (max-width:600px){
+  .ticker{padding:7px 0}
+  .ring-wrap{width:112vmin}
+  .ring-b{width:84vmin}
+  .fl{font-size:calc(clamp(20px,6vw,34px) * var(--s,1))}
+  .badge-cert{top:-.5em;right:-2px;font-size:11px;padding:.3em .55em;border-width:2.5px;box-shadow:3px 3px 0 var(--ink)}
+  .danmu-layer span{font-size:12px}
+  .cert{padding-left:20px;padding-right:20px}
+  .cert-list{gap:9px 10px}
+  .cert-seal{right:8px;top:34%;width:88px}
+  .cert-foot{gap:10px}
+  .qr svg{width:64px}
+  .sign span{font-size:21px}
+  .toast{bottom:74px}
+  .stat-tag{font-size:11.5px}
+}
+@media (max-width:380px){
+  .actions{gap:10px}
+  .btn{padding:.8em 1.15em;font-size:15px}
+  .cert-list{gap:8px 10px}
+  .cert-list li{padding:.34em .55em}
+  .cert-seal{position:relative;top:auto;right:auto;display:block;width:76px;margin:4px auto 2px;transform:rotate(-9deg)}
+}
+@media (max-width:350px){
+  .cert-list b{font-size:11.5px}
+  .cert-list b.mono{font-size:10.5px}
+  .cert-list li{padding:.3em .45em}
+}
+
+/* ---------------- 减少动态效果偏好 ---------------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+  }
+  .reveal.pre{opacity:1 !important;translate:0 0 !important}
+  .ring-wrap svg{animation:none !important}
+}
+</style>
+</head>
+<body>
+
+<!-- 顶部滚动公告 -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <div class="ticker-group">
+      <span>📢 紧急通知：宇宙整活委员会已正式认证「小翰呈是gay」</span>
+      <span>⭐ 全网通报表彰</span>
+      <span>✅ 终身有效 · 不可撤销 · 不可上诉</span>
+      <span class="hot">🔥 全体好友 10086 票一致通过</span>
+      <span>💬 请小翰呈不要狡辩</span>
+      <span>📣 转需 · 不转不是朋友</span>
+    </div>
+    <div class="ticker-group" aria-hidden="true">
+      <span>📢 紧急通知：宇宙整活委员会已正式认证「小翰呈是gay」</span>
+      <span>⭐ 全网通报表彰</span>
+      <span>✅ 终身有效 · 不可撤销 · 不可上诉</span>
+      <span class="hot">🔥 全体好友 10086 票一致通过</span>
+      <span>💬 请小翰呈不要狡辩</span>
+      <span>📣 转需 · 不转不是朋友</span>
+    </div>
+  </div>
+</div>
+
+<main>
+  <!-- ============ 主舞台 ============ -->
+  <section class="hero" id="top" aria-labelledby="megaTitle">
+    <div class="dots" aria-hidden="true"></div>
+
+    <div class="floaties" aria-hidden="true">
+      <span class="fl" style="--x:4%;--y:16%;--s:1.15;--d:0s;--dur:5.2s">🌈</span>
+      <span class="fl" style="--x:88%;--y:13%;--s:1;--d:-1.2s;--dur:6s">😂</span>
+      <span class="fl" style="--x:8%;--y:72%;--s:.95;--d:-2.4s;--dur:5.7s">🔥</span>
+      <span class="fl" style="--x:85%;--y:68%;--s:1.05;--d:-.6s;--dur:6.3s">💅</span>
+      <span class="fl" style="--x:16%;--y:40%;--s:.75;--d:-3s;--dur:5s">✨</span>
+      <span class="fl" style="--x:90%;--y:40%;--s:.8;--d:-1.8s;--dur:5.5s">🎉</span>
+      <span class="fl" style="--x:2%;--y:52%;--s:.85;--d:-.9s;--dur:6.1s">📢</span>
+      <span class="fl" style="--x:74%;--y:82%;--s:.9;--d:-2s;--dur:5.4s">👑</span>
+      <span class="fl" style="--x:18%;--y:85%;--s:.85;--d:-1.4s;--dur:5.9s">💖</span>
+      <span class="fl" style="--x:68%;--y:6%;--s:.8;--d:-.4s;--dur:5.1s">⚡</span>
+      <span class="fl" style="--x:12%;--y:5%;--s:.8;--d:-2.8s;--dur:6.4s">🏳️‍🌈</span>
+      <span class="fl" style="--x:92%;--y:52%;--s:.7;--d:-3.4s;--dur:5.8s">🫠</span>
+    </div>
+
+    <!-- 旋转弹幕环 A -->
+    <div class="ring-wrap ring-a" aria-hidden="true">
+      <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <defs>
+          <path id="ringPathA" d="M400,400 m-330,0 a330,330 0 1,1 660,0 a330,330 0 1,1 -660,0"/>
+        </defs>
+        <text class="ring-text">
+          <textPath href="#ringPathA" xlink:href="#ringPathA" startOffset="0" textLength="2050" lengthAdjust="spacing">小翰呈是gay ✦ 官方认证 ✦ 小翰呈是gay ✦ 官方认证 ✦ 小翰呈是gay ✦ 官方认证 ✦ 小翰呈是gay ✦ 官方认证 ✦ </textPath>
+        </text>
+      </svg>
+    </div>
+    <!-- 旋转弹幕环 B -->
+    <div class="ring-wrap ring-b" aria-hidden="true">
+      <svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <defs>
+          <path id="ringPathB" d="M400,400 m-292,0 a292,292 0 1,1 584,0 a292,292 0 1,1 -584,0"/>
+        </defs>
+        <text class="ring-text">
+          <textPath href="#ringPathB" xlink:href="#ringPathB" startOffset="0" textLength="1812" lengthAdjust="spacing">GAY! GAY! GAY! ⚡ 小翰呈 ⚡ GAY! GAY! GAY! ⚡ 小翰呈 ⚡ GAY! GAY! GAY! ⚡ 小翰呈 ⚡ GAY! GAY! GAY! ⚡ 小翰呈 ⚡ </textPath>
+        </text>
+      </svg>
+    </div>
+
+    <!-- 横向弹幕 -->
+    <div class="danmu-layer" aria-hidden="true">
+      <span style="--top:17%;--dur:15s;--delay:-4s;--col:#ffe600">📣 前方高能：小翰呈出没</span>
+      <span style="--top:80%;--dur:19s;--delay:-9s;--col:#ff7ad9">💅 已阅，是真的</span>
+      <span style="--top:7%;--dur:21s;--delay:-13s;--col:#18e0ff">😂 笑不活了家人们</span>
+      <span style="--top:90%;--dur:17s;--delay:-6s;--col:#a8ff3e">🔥 官方认证，童叟无欺</span>
+    </div>
+
+    <div class="hero-inner">
+      <div class="eyebrow">
+        <span class="live-dot" aria-hidden="true"></span>
+        宇宙整活委员会 · 特别公告 · 第 666 号
+      </div>
+
+      <div class="title-wrap">
+        <h1 class="mega" id="megaTitle" aria-label="小翰呈是gay">
+          <span class="ch" style="--c:#ff3b8d" aria-hidden="true">小</span>
+          <span class="ch" style="--c:#ff9f1c" aria-hidden="true">翰</span>
+          <span class="ch" style="--c:#ffe600" aria-hidden="true">呈</span>
+          <span class="ch" style="--c:#a8ff3e" aria-hidden="true">是</span>
+          <span class="ch en" style="--c:#22e3ff" aria-hidden="true">g</span>
+          <span class="ch en" style="--c:#b07bff" aria-hidden="true">a</span>
+          <span class="ch en" style="--c:#ff6ad5" aria-hidden="true">y</span>
+        </h1>
+        <div class="badge-cert" aria-hidden="true">✅ 官方认证</div>
+      </div>
+
+      <p class="lede">经全体好友 <b>10086</b> 票一致通过 · 现予全网通报表彰</p>
+
+      <div class="hero-cta">
+        <div class="actions">
+          <button class="btn btn--yes" id="yesBtn" type="button">😂 我信了</button>
+          <button class="btn btn--no" id="noBtn" type="button">🧐 我不信</button>
+        </div>
+        <div class="tally" id="tally" title="真实票数：每点一次按钮就 +1，可以反复点">
+          <span class="tally-yes">✅ 已信 <b id="believeCount">…</b> 票</span>
+          <span class="tally-sep" aria-hidden="true">·</span>
+          <span class="tally-no">🧐 嘴硬 <b id="doubtCount">…</b> 票</span>
+        </div>
+        <a class="cert-link" href="#cert">📜 查看官方认证证书 ↓</a>
+      </div>
+
+      <div class="witness" id="witnessBox" title="真实计数 · 每打开一次页面 +1 · 数字实时同步">
+        <span class="witness-flag">真实计数</span>已有 <b id="witnessCount">…</b> 位朋友前来见证
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 数据卡片 ============ -->
+  <section class="stats" id="stats" aria-labelledby="statsTitle">
+    <div class="stats-inner">
+      <div class="stats-head reveal">
+        <span class="kicker">📊 权威数据 · 假一赔十</span>
+        <br>
+        <h2 id="statsTitle">离谱，但真实</h2>
+      </div>
+
+      <div class="stats-grid">
+        <div class="reveal" style="transition-delay:.05s">
+          <article class="stat-card" style="--tilt:-2.2deg;--bg:#ffe600;--fg:#140f2b">
+            <div class="stat-icon" aria-hidden="true">🏆</div>
+            <div class="stat-k">认证等级</div>
+            <div class="stat-v">SSR+</div>
+            <p>稀有度 0.0001%，gay 含量经实验室检测高达 99.9%。</p>
+            <span class="stat-tag">全球限量</span>
+          </article>
+        </div>
+        <div class="reveal" style="transition-delay:.16s">
+          <article class="stat-card" style="--tilt:1.8deg;--bg:#ff2e88;--fg:#140f2b">
+            <div class="stat-icon" aria-hidden="true">😤</div>
+            <div class="stat-k">嘴硬程度</div>
+            <div class="stat-v">MAX</div>
+            <p>嘴硬指数 999+，实测每否认一次，可信度直接下降 10%。</p>
+            <span class="stat-tag">经典症状</span>
+          </article>
+        </div>
+        <div class="reveal" style="transition-delay:.27s">
+          <article class="stat-card" style="--tilt:-1.4deg;--bg:#18e0ff;--fg:#140f2b">
+            <div class="stat-icon" aria-hidden="true">📡</div>
+            <div class="stat-k">扩散速度</div>
+            <div class="stat-v">光速</div>
+            <p>平均 0.5 秒传遍整个群聊，转发量已突破 10 万+。</p>
+            <span class="stat-tag">热搜预定</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 认证证书 ============ -->
+  <section class="cert-section" id="cert" aria-labelledby="certTitle">
+    <div class="cert-wrap reveal">
+      <article class="cert">
+        <div class="cert-head">
+          <span class="cert-mini">OFFICIAL CERTIFICATE</span>
+          <h2 id="certTitle"><em>gay</em> 资格认证证书</h2>
+        </div>
+
+        <p class="cert-text">
+          兹证明 <strong>小翰呈</strong> 选手，经宇宙整活委员会严格评审、全体好友一致投票，正式荣获 <mark>「gay」</mark> 荣誉称号，特发此证，以资鼓励，请勿骄傲。
+        </p>
+
+        <ul class="cert-list">
+          <li><span>认证等级</span><b>SSR+ · 永久有效</b></li>
+          <li><span>认证编号</span><b class="mono">XHC-GAY-1226</b></li>
+          <li><span>评审方式</span><b>全员一致通过</b></li>
+          <li><span>签发日期</span><b class="date">2026.12.26</b></li>
+        </ul>
+
+        <div class="cert-seal" aria-hidden="true">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+            <defs>
+              <path id="sealPath" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/>
+            </defs>
+            <circle cx="100" cy="100" r="94" fill="none" stroke="currentColor" stroke-width="5"/>
+            <circle cx="100" cy="100" r="86" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/>
+            <circle cx="100" cy="100" r="56" fill="none" stroke="currentColor" stroke-width="3"/>
+            <text font-size="16.5" font-weight="900" fill="currentColor" letter-spacing="0">
+              <textPath href="#sealPath" xlink:href="#sealPath" startOffset="0" textLength="425" lengthAdjust="spacing">宇宙整活委员会 · OFFICIAL CERTIFIED · </textPath>
+            </text>
+            <text x="100" y="98" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="38" font-weight="900" fill="currentColor">GAY</text>
+            <text x="100" y="124" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="900" fill="currentColor" letter-spacing="3">官方认证</text>
+          </svg>
+        </div>
+
+        <div class="cert-foot">
+          <div class="sign">
+            签发人：<span>全体朋友</span>
+            <small>（含正在看手机的你）</small>
+          </div>
+          <div class="qr">
+            <svg viewBox="0 0 21 21" shape-rendering="crispEdges" aria-hidden="true">
+              <defs>
+                <pattern id="qrPat" width="4" height="4" patternUnits="userSpaceOnUse">
+                  <rect width="4" height="4" fill="#fff"/>
+                  <rect width="1" height="1" fill="#140f2b"/>
+                  <rect x="2" width="1" height="1" fill="#140f2b"/>
+                  <rect x="1" y="1" width="1" height="1" fill="#140f2b"/>
+                  <rect x="3" y="1" width="1" height="1" fill="#140f2b"/>
+                  <rect y="2" width="1" height="1" fill="#140f2b"/>
+                  <rect x="2" y="2" width="2" height="1" fill="#140f2b"/>
+                  <rect x="1" y="3" width="1" height="1" fill="#140f2b"/>
+                </pattern>
+              </defs>
+              <rect width="21" height="21" fill="url(#qrPat)"/>
+              <g>
+                <rect x="0" y="0" width="7" height="7" fill="#fff"/>
+                <rect x="0.5" y="0.5" width="6" height="6" fill="none" stroke="#140f2b" stroke-width="1"/>
+                <rect x="2" y="2" width="3" height="3" fill="#140f2b"/>
+                <rect x="14" y="0" width="7" height="7" fill="#fff"/>
+                <rect x="14.5" y="0.5" width="6" height="6" fill="none" stroke="#140f2b" stroke-width="1"/>
+                <rect x="16" y="2" width="3" height="3" fill="#140f2b"/>
+                <rect x="0" y="14" width="7" height="7" fill="#fff"/>
+                <rect x="0.5" y="14.5" width="6" height="6" fill="none" stroke="#140f2b" stroke-width="1"/>
+                <rect x="2" y="16" width="3" height="3" fill="#140f2b"/>
+              </g>
+              <rect x="8" y="8" width="5" height="5" fill="#fff"/>
+              <rect x="9" y="9" width="3" height="1" fill="#ff2e88"/>
+              <rect x="9" y="10" width="3" height="1" fill="#ffe600"/>
+              <rect x="9" y="11" width="3" height="1" fill="#18e0ff"/>
+            </svg>
+            <span>扫码查看<br>结果还是 gay</span>
+          </div>
+        </div>
+
+        <p class="cert-note">
+          * 本证书最终解释权归小翰呈的所有朋友所有；不可撤销、不可上诉。本页面纯属朋友间娱乐整活，请勿严肃解读。
+        </p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 页脚 ============ -->
+<footer class="foot">
+  <div class="rainbow-bar" aria-hidden="true"></div>
+  <div class="foot-inner">
+    <p class="foot-big">🤝 友情提示：本页面为朋友间娱乐整活，请勿严肃解读</p>
+    <p>绝无恶意 · 不含真实敏感信息 · 仅供欢乐分享</p>
+    <p class="foot-note">👀 上方见证数为真实访问计数，每打开一次页面 +1；「已信 / 嘴硬」为真实点击票数，每点一次 +1</p>
+    <p class="domain">本页面由 <strong>小翰呈.是.gay</strong> 独家冠名播出</p>
+    <p class="puny" id="domainPuny" aria-hidden="true"></p>
+  </div>
+</footer>
+
+<!-- 动效层与控件 -->
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="sound-toggle" id="soundToggle" type="button" aria-label="关闭音效" aria-pressed="true" title="开关音效">🔊</button>
+
+<script>
+(function(){
+  'use strict';
+
+  var reduced = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function $(sel){ return document.querySelector(sel); }
+
+  /* ================= 音效（WebAudio，无外部资源） ================= */
+  var audioCtx = null;
+  var soundOn = true;
+  var soundBtn = $('#soundToggle');
+
+  function ensureAudio(){
+    try{
+      if(!audioCtx){
+        var AC = window.AudioContext || window.webkitAudioContext;
+        if(!AC) return null;
+        audioCtx = new AC();
+      }
+      if(audioCtx.state === 'suspended' && audioCtx.resume){ audioCtx.resume(); }
+      return audioCtx;
+    }catch(e){ return null; }
+  }
+
+  function tone(freq, start, dur, type, vol){
+    if(!soundOn) return;
+    var c = ensureAudio();
+    if(!c) return;
+    try{
+      var t = c.currentTime + start;
+      var o = c.createOscillator();
+      var g = c.createGain();
+      o.type = type || 'triangle';
+      o.frequency.setValueAtTime(freq, t);
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(vol || 0.07, t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.connect(g);
+      g.connect(c.destination);
+      o.start(t);
+      o.stop(t + dur + 0.03);
+    }catch(e){}
+  }
+  function sfxYes(){
+    [523.25, 659.25, 783.99, 1046.5].forEach(function(f, i){
+      tone(f, i * 0.075, 0.17, 'triangle', 0.07);
+    });
+  }
+  function sfxNo(){
+    tone(300, 0, 0.18, 'sawtooth', 0.045);
+    tone(190, 0.11, 0.26, 'sawtooth', 0.045);
+  }
+  function sfxPop(){
+    tone(880, 0, 0.08, 'sine', 0.05);
+  }
+
+  if(soundBtn){
+    soundBtn.addEventListener('click', function(){
+      soundOn = !soundOn;
+      soundBtn.textContent = soundOn ? '🔊' : '🔇';
+      soundBtn.setAttribute('aria-pressed', String(soundOn));
+      soundBtn.setAttribute('aria-label', soundOn ? '关闭音效' : '开启音效');
+      if(soundOn) sfxPop();
+    });
+  }
+
+  /* ================= 彩带撒花（Canvas，轻量） ================= */
+  var canvas = $('#fx');
+  var cvs = canvas ? canvas.getContext('2d') : null;
+  var W = 0, H = 0, dpr = 1;
+  var pieces = [];
+  var running = false;
+  var COLORS = ['#ff2e88', '#ff8a1f', '#ffe600', '#a8ff3e', '#18e0ff', '#7b2dff', '#ff6ad5', '#ffffff'];
+
+  function fitCanvas(){
+    if(!cvs) return;
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth;
+    H = window.innerHeight;
+    canvas.width = Math.round(W * dpr);
+    canvas.height = Math.round(H * dpr);
+    canvas.style.width = W + 'px';
+    canvas.style.height = H + 'px';
+    cvs.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  if(cvs){
+    fitCanvas();
+    window.addEventListener('resize', fitCanvas);
+  }
+
+  function burst(x, y, n, power){
+    if(!cvs || reduced) return;
+    n = n || 60;
+    power = power || 1;
+    for(var i = 0; i < n; i++){
+      var a = Math.random() * Math.PI * 2;
+      var sp = (Math.random() * 9 + 3.5) * power;
+      pieces.push({
+        x: x, y: y,
+        vx: Math.cos(a) * sp,
+        vy: Math.sin(a) * sp - 4.2,
+        w: 6 + Math.random() * 7,
+        h: 9 + Math.random() * 9,
+        rot: Math.random() * Math.PI * 2,
+        vr: (Math.random() - 0.5) * 0.34,
+        c: COLORS[(Math.random() * COLORS.length) | 0],
+        life: 1
+      });
+    }
+    if(pieces.length > 520) pieces.splice(0, pieces.length - 520);
+    if(!running){
+      running = true;
+      window.requestAnimationFrame(tick);
+    }
+  }
+
+  function tick(){
+    if(!cvs){ running = false; return; }
+    cvs.clearRect(0, 0, W, H);
+    for(var i = pieces.length - 1; i >= 0; i--){
+      var p = pieces[i];
+      p.vy += 0.42;
+      p.vx *= 0.985;
+      p.x += p.vx;
+      p.y += p.vy;
+      p.rot += p.vr;
+      p.life -= 0.0062;
+      if(p.y > H + 46 || p.life <= 0){
+        pieces.splice(i, 1);
+        continue;
+      }
+      cvs.save();
+      cvs.translate(p.x, p.y);
+      cvs.rotate(p.rot);
+      cvs.globalAlpha = Math.max(0, Math.min(1, p.life * 1.7));
+      cvs.fillStyle = p.c;
+      cvs.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+      cvs.restore();
+    }
+    if(pieces.length){
+      window.requestAnimationFrame(tick);
+    }else{
+      running = false;
+      cvs.clearRect(0, 0, W, H);
+    }
+  }
+
+  /* ================= 滚动进场 ================= */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if(!reduced && 'IntersectionObserver' in window){
+    reveals.forEach(function(el){ el.classList.add('pre'); });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ================= 桌面端视差 ================= */
+  var hero = $('.hero');
+  if(!reduced && hero && window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches){
+    var pending = false, lastX = 0, lastY = 0;
+    hero.addEventListener('pointermove', function(e){
+      if(e.pointerType === 'touch') return;
+      lastX = e.clientX; lastY = e.clientY;
+      if(pending) return;
+      pending = true;
+      window.requestAnimationFrame(function(){
+        pending = false;
+        var mx = (lastX / window.innerWidth - 0.5).toFixed(3);
+        var my = (lastY / window.innerHeight - 0.5).toFixed(3);
+        hero.style.setProperty('--mx', mx);
+        hero.style.setProperty('--my', my);
+      });
+    });
+    hero.addEventListener('pointerleave', function(){
+      hero.style.setProperty('--mx', '0');
+      hero.style.setProperty('--my', '0');
+    });
+  }
+
+  /* ================= 真实见证计数（默认 Abacus，可换自建 Worker） =================
+     · 默认走 Abacus 免费计数 API：无需后端，GitHub Pages 纯静态即可用。
+       GET /hit/命名空间/key    → 真实计数 +1，返回 {"value": n}
+       GET /get/命名空间/key    → 只读取，返回 {"value": n}
+       GET /stream/命名空间/key → SSE 实时推送（别人打开页面时，当前页数字实时 +1）
+     · 每次打开页面 +1；把 oncePerDay 改成 true 后，同一浏览器每天只 +1。
+     · 按钮「我信了 / 我不信」也是真实计数：分别写入同命名空间的 believe / doubt 计数器，
+       每点一次 +1、可重复点（服务端限速约 30 次 / 10 秒 / IP）；
+       按钮下方的「已信 / 嘴硬」票数即真实票数（每 20 秒同步一次）。
+     · 想换成自己的 Cloudflare Worker（见 counter-worker/worker.js）：
+       把 api 改成 Worker 地址，并把 live 改成 false（自动走轮询）。
+     · 想保留 9527 当开场基数：把 base 改成 9527（这部分就不是真实数据了）。
+     · 也可在页面加载前用 window.XHC_COUNTER = {...} 覆盖下面配置。            */
+  var COUNTER = {
+    api: 'https://abacus.jasoncameron.dev',
+    namespace: 'xiaohancheng-gay-2026-v2',
+    key: 'witness',
+    voteKeys: { believe: 'believe', doubt: 'doubt' }, // 两个按钮对应的真实计数器
+    base: 0,            // 起始基数；纯真实计数保持 0
+    oncePerDay: false,  // false = 每次打开页面 +1；true = 同一浏览器每天只 +1
+    live: true,         // SSE 实时同步；自建 Worker 不支持 SSE 时设为 false
+    pollSeconds: 20     // 轮询间隔（秒）；也用于同步「已信 / 嘴硬」票数
+  };
+  if(window.XHC_COUNTER){
+    Object.keys(window.XHC_COUNTER).forEach(function(k){ COUNTER[k] = window.XHC_COUNTER[k]; });
+  }
+
+  var counterCtl = (function initCounter(){
+    var witnessEl = $('#witnessCount');
+    var voteEls = { believe: $('#believeCount'), doubt: $('#doubtCount') };
+    var noopCtl = {
+      vote: function(){ return Promise.resolve({ ok: false, status: 0 }); }
+    };
+    if(!witnessEl || typeof fetch !== 'function') return noopCtl;
+    var NS = String(COUNTER.namespace || '');
+    var KEY = String(COUNTER.key || '');
+    var VOTE_KEYS = {
+      believe: String((COUNTER.voteKeys && COUNTER.voteKeys.believe) || 'believe'),
+      doubt: String((COUNTER.voteKeys && COUNTER.voteKeys.doubt) || 'doubt')
+    };
+    var API = String(COUNTER.api || '').replace(/\/+$/, '');
+    var BASE = Number(COUNTER.base) || 0;
+    var CACHE_KEY = 'xhc_witness_cache:' + NS + ':' + KEY;
+    var DAY_KEY = 'xhc_witness_day:' + NS + ':' + KEY;
+    var VOTE_CACHE_KEY = 'xhc_vote_cache:' + NS;
+    var shown = null;
+    var stream = null;
+    var shouldHit = true;
+    var reconnectTimer = 0;
+
+    function storeGet(k){ try{ return window.localStorage.getItem(k); }catch(e){ return null; } }
+    function storeSet(k, v){ try{ window.localStorage.setItem(k, v); }catch(e){} }
+    function todayString(){
+      var d = new Date();
+      return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+    }
+    function apiUrl(action, key){
+      return API + '/' + action + '/' + encodeURIComponent(NS) + '/' + encodeURIComponent(key || KEY);
+    }
+
+    function fetchJSON(url, timeoutMs){
+      return new Promise(function(resolve, reject){
+        var settled = false;
+        var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+        var timer = window.setTimeout(function(){
+          if(settled) return;
+          settled = true;
+          if(ctrl){ try{ ctrl.abort(); }catch(e){} }
+          reject(new Error('timeout'));
+        }, timeoutMs || 9000);
+        fetch(url, { cache: 'no-store', signal: ctrl ? ctrl.signal : undefined, headers: { 'Accept': 'application/json' } })
+          .then(function(res){
+            return res.json().catch(function(){ return null; }).then(function(data){
+              if(!res.ok){
+                var msg = (data && data.error) ? data.error : '';
+                var err = new Error('HTTP ' + res.status + (msg ? ': ' + msg : ''));
+                err.status = res.status;
+                throw err;
+              }
+              return data;
+            });
+          })
+          .then(function(data){
+            if(settled) return;
+            settled = true;
+            window.clearTimeout(timer);
+            resolve(data);
+          })
+          .catch(function(err){
+            if(settled) return;
+            settled = true;
+            window.clearTimeout(timer);
+            reject(err);
+          });
+      });
+    }
+
+    function render(value, bump){
+      if(typeof value !== 'number' || !isFinite(value) || value < 0) return;
+      var text = (value + BASE).toLocaleString('en-US');
+      if(text !== shown){
+        shown = text;
+        witnessEl.textContent = text;
+        storeSet(CACHE_KEY, JSON.stringify({ v: value, t: Date.now() }));
+        if(bump){
+          witnessEl.classList.remove('bump');
+          void witnessEl.offsetWidth;
+          witnessEl.classList.add('bump');
+        }
+      }
+    }
+
+    // 1) 先显示上次缓存，避免网络慢时一直显示“…”
+    var cached = null;
+    try{ cached = JSON.parse(storeGet(CACHE_KEY) || 'null'); }catch(e){}
+    if(cached && typeof cached.v === 'number') render(cached.v, false);
+
+    // 2) 本次访问：需要计数走 /hit，已计过（oncePerDay）走 /get
+    //    若遇到 429（同一 WiFi 下多人同时打开时可能触发限速），按服务端提示退避重试
+    shouldHit = COUNTER.oncePerDay ? (storeGet(DAY_KEY) !== todayString()) : true;
+    var hitInFlight = false;
+    function hitOrRead(attempt){
+      attempt = attempt || 0;
+      if(hitInFlight) return Promise.resolve();
+      hitInFlight = true;
+      var action = shouldHit ? 'hit' : 'get';
+      function done(){ hitInFlight = false; }
+      return fetchJSON(apiUrl(action)).then(function(data){
+        if(!data || typeof data.value !== 'number') throw new Error('bad payload');
+        if(action === 'hit'){
+          storeSet(DAY_KEY, todayString());
+          shouldHit = false;
+        }
+        render(data.value, true);
+        done();
+      }).catch(function(err){
+        // 计数器尚未创建时 /get 会 404，自动改走 /hit 创建并 +1
+        if(action === 'get' && err && err.status === 404){
+          done();
+          shouldHit = true;
+          return hitOrRead(attempt);
+        }
+        if(err && err.status === 429 && attempt < 6){
+          done();
+          window.setTimeout(function(){ hitOrRead(attempt + 1).catch(function(){}); }, rateLimitDelay(err));
+          return;
+        }
+        done();
+        throw err;
+      });
+    }
+    hitOrRead(0).catch(function(){
+      /* 网络失败：保留缓存值；还没有缓存则显示“…”；SSE 或轮询会继续补上 */
+    });
+
+    // 3) 实时同步：优先 SSE；失败 20 秒后重连，期间由轮询兜底
+    function connectStream(){
+      if(!COUNTER.live || !('EventSource' in window)) return;
+      if(stream){ try{ stream.close(); }catch(e){} stream = null; }
+      try{ stream = new EventSource(apiUrl('stream')); }catch(e){ stream = null; return; }
+      stream.onmessage = function(ev){
+        try{
+          var data = JSON.parse(ev.data);
+          if(data && typeof data.value === 'number') render(data.value, true);
+        }catch(e){}
+      };
+      stream.onerror = function(){
+        if(stream){ try{ stream.close(); }catch(e){} stream = null; }
+        window.clearTimeout(reconnectTimer);
+        reconnectTimer = window.setTimeout(connectStream, 20000);
+      };
+    }
+    function pollTick(){
+      if(document.hidden) return;
+      refreshVotes(true);
+      if(stream && stream.readyState === 1) return;
+      if(shouldHit){
+        hitOrRead().catch(function(){});
+        return;
+      }
+      fetchJSON(apiUrl('get')).then(function(data){
+        if(data && typeof data.value === 'number') render(data.value, true);
+      }).catch(function(){});
+    }
+    connectStream();
+    if(COUNTER.pollSeconds > 0){
+      window.setInterval(pollTick, Math.max(10, Number(COUNTER.pollSeconds) || 20) * 1000);
+      document.addEventListener('visibilitychange', function(){ if(!document.hidden) pollTick(); });
+    }
+
+    /* ---------- 按钮真实投票：「我信了」→ believe，「我不信」→ doubt（每点一次 +1，可重复点） ---------- */
+    var voteState = {
+      believe: { value: null },
+      doubt: { value: null }
+    };
+    function renderVote(kind, bump){
+      var el = voteEls[kind], st = voteState[kind];
+      if(!el || !st || st.value === null) return;
+      el.textContent = st.value.toLocaleString('en-US');
+      if(bump){
+        el.classList.remove('bump');
+        void el.offsetWidth;
+        el.classList.add('bump');
+      }
+    }
+    function cacheVotes(){
+      var out = {};
+      ['believe', 'doubt'].forEach(function(kind){
+        if(voteState[kind].value !== null) out[kind] = voteState[kind].value;
+      });
+      if(out.believe !== undefined || out.doubt !== undefined) storeSet(VOTE_CACHE_KEY, JSON.stringify(out));
+    }
+    function fetchVoteCount(kind, action){
+      return fetchJSON(apiUrl(action, VOTE_KEYS[kind])).then(function(data){
+        if(!data || typeof data.value !== 'number') throw new Error('bad payload');
+        return data.value;
+      });
+    }
+    // 先展示上次缓存的票数
+    try{
+      var voteCache = JSON.parse(storeGet(VOTE_CACHE_KEY) || 'null');
+      if(voteCache){
+        ['believe', 'doubt'].forEach(function(kind){
+          if(typeof voteCache[kind] === 'number'){ voteState[kind].value = voteCache[kind]; renderVote(kind, false); }
+        });
+      }
+    }catch(e){}
+    // 读取真实票数（还没人点过时 /get 返回 404，按 0 显示）
+    function refreshVotes(bump){
+      return Promise.all(['believe', 'doubt'].map(function(kind){
+        return fetchVoteCount(kind, 'get').then(function(v){
+          var old = voteState[kind].value;
+          if(old !== null && v < old) return; // 旧响应比已显示的少，忽略
+          voteState[kind].value = v;
+          renderVote(kind, !!bump && old !== null && v !== old);
+        }).catch(function(err){
+          if(err && err.status === 404){
+            var old2 = voteState[kind].value;
+            if(old2 === null || old2 === 0){ voteState[kind].value = 0; renderVote(kind, false); }
+          }
+          /* 其他错误：保留缓存或“…” */
+        });
+      })).then(cacheVotes);
+    }
+    // 拉取票数；若首屏遇到 429 被限速（value 仍为 null）就退避重试几次
+    function initialVotes(attempt){
+      refreshVotes(false).then(function(){
+        var pending = false;
+        ['believe', 'doubt'].forEach(function(kind){ if(voteState[kind].value === null) pending = true; });
+        if(pending && attempt < 4) window.setTimeout(function(){ initialVotes(attempt + 1); }, 2200 + attempt * 800);
+      });
+    }
+    initialVotes(0);
+
+    // 每次调用都真实 /hit 一次；点击先进队列再逐个发送：
+    //  · 点得再快也不会丢票，每一票都会按顺序真实 +1
+    //  · 请求间隔 340ms，避开 Abacus「30 次 / 10 秒 / IP」限速；万一还是 429，会按提示等待后重试
+    var voteQueue = [];
+    var voteBusy = false;
+    var lastVoteSent = 0;
+    var VOTE_GAP_MS = 340;
+
+    function sleep(ms){ return new Promise(function(r){ window.setTimeout(r, ms); }); }
+    function rateLimitDelay(err){
+      var msg = String((err && err.message) || '');
+      var m = /in\s+(\d+(?:\.\d+)?)\s*s/i.exec(msg);
+      return m ? Math.max(1000, Math.ceil(parseFloat(m[1]) * 1000) + 250) : 1200;
+    }
+    function finishVoteJob(job, result){
+      job.resolve(result);
+      if(voteQueue.length){
+        runVoteJob(voteQueue.shift(), 0);
+      }else{
+        voteBusy = false;
+      }
+    }
+    function runVoteJob(job, attempt){
+      var st = voteState[job.kind];
+      var wait = Math.max(0, VOTE_GAP_MS - (Date.now() - lastVoteSent));
+      sleep(wait).then(function(){
+        lastVoteSent = Date.now();
+        return fetchVoteCount(job.kind, 'hit');
+      }).then(function(v){
+        var prev = st.value;
+        if(prev === null || v > prev){
+          st.value = v;
+          renderVote(job.kind, true);
+          cacheVotes();
+        }
+        finishVoteJob(job, { ok: true, value: st.value });
+      }).catch(function(err){
+        if(err && err.status === 429 && attempt < 4){
+          // 被限速：按服务端提示等待后重试，这一票不能被吞掉
+          window.setTimeout(function(){ runVoteJob(job, attempt + 1); }, rateLimitDelay(err));
+          return;
+        }
+        finishVoteJob(job, { ok: false, status: (err && err.status) || 0, error: String((err && err.message) || err) });
+      });
+    }
+    // 返回的 Promise 在“这一票”真正写进服务端后才 resolve（票数已是当前真实累计值）
+    function castVote(kind){
+      return new Promise(function(resolve){
+        if(!voteState[kind]){ resolve({ ok: false, status: 0 }); return; }
+        voteQueue.push({ kind: kind, resolve: resolve });
+        if(!voteBusy){
+          voteBusy = true;
+          runVoteJob(voteQueue.shift(), 0);
+        }
+      });
+    }
+
+    return { vote: castVote };
+  })();
+
+  /* ================= 交互逻辑 ================= */
+  var titleWrap = $('.title-wrap');
+  var mega = $('.mega');
+  var yesBtn = $('#yesBtn');
+  var noBtn = $('#noBtn');
+  var toastEl = $('#toast');
+  var toastTimer = 0;
+  var flashTimers = new WeakMap();
+  var noCount = 0;
+  var NO_LABELS = ['🧐 我不信', '😤 嘴硬', '🙄 真不信', '😵 服了行吧', '✅ 我信了，行了吧'];
+
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  function flash(btn, text){
+    if(!btn) return;
+    if(!btn.dataset.orig) btn.dataset.orig = btn.innerHTML;
+    btn.textContent = text;
+    window.clearTimeout(flashTimers.get(btn));
+    flashTimers.set(btn, window.setTimeout(function(){
+      btn.innerHTML = btn.dataset.orig;
+    }, 1050));
+  }
+
+  function hop(){
+    if(!mega) return;
+    mega.classList.remove('hop');
+    void mega.offsetWidth;
+    mega.classList.add('hop');
+  }
+
+  function popText(text, x, y, color){
+    var el = document.createElement('span');
+    el.className = 'pop-text';
+    el.textContent = text;
+    el.style.left = x + 'px';
+    el.style.top = y + 'px';
+    el.style.color = color || '#ffe600';
+    document.body.appendChild(el);
+    var kill = function(){ if(el.parentNode) el.parentNode.removeChild(el); };
+    el.addEventListener('animationend', kill);
+    window.setTimeout(kill, 1900);
+  }
+
+  function likeYes(){
+    sfxYes();
+    hop();
+    if(yesBtn){
+      var r = yesBtn.getBoundingClientRect();
+      var cx = r.left + r.width / 2;
+      var cy = r.top + r.height / 2;
+      burst(cx, cy, 92, 1);
+      burst(cx - Math.min(120, W * 0.22), cy + 18, 34, 0.85);
+      burst(cx + Math.min(120, W * 0.22), cy + 18, 34, 0.85);
+    }
+    // 真实投票：每点一次都写入「已信」计数器 +1，可重复点（不注水、不设每浏览器限制）
+    counterCtl.vote('believe').then(function(res){
+      if(res && res.ok){
+        if(yesBtn) flash(yesBtn, '✅ 已信 +1');
+        showToast('已信 +1 ✅ 已信榜累计 ' + Number(res.value).toLocaleString('en-US') + ' 票');
+      }else if(res && res.status === 429){
+        if(yesBtn) flash(yesBtn, '🐢 手速太快');
+        showToast('点太快啦，歇一秒再点 😂');
+      }else{
+        if(yesBtn) flash(yesBtn, '⚠️ 稍后再试');
+        showToast('计数服务开小差了，过会儿再点一次 🙏');
+      }
+    });
+  }
+
+  if(yesBtn){
+    yesBtn.addEventListener('click', likeYes);
+  }
+
+  if(noBtn){
+    noBtn.addEventListener('click', function(){
+      if(noCount >= 4){
+        likeYes();
+        return;
+      }
+      noCount++;
+      if(noCount >= 4){
+        noBtn.textContent = '✅ 我信了，行了吧';
+        showToast('嘴硬值已满！系统自动为你完成认证 😂');
+        likeYes();
+        return;
+      }
+      // 真实投票：每点一次「我不信」都写入「嘴硬」计数器 +1，可重复点
+      counterCtl.vote('doubt').then(function(res){
+        if(!res || !res.ok){
+          if(res && res.status === 429) showToast('点太快啦，歇一秒再点 😂');
+          else showToast('计数服务开小差了，过会儿再试 🙏');
+        }
+      });
+      noBtn.textContent = NO_LABELS[noCount];
+      if(hero){
+        hero.classList.remove('shake');
+        void hero.offsetWidth;
+        hero.classList.add('shake');
+        window.setTimeout(function(){ hero.classList.remove('shake'); }, 520);
+      }
+      sfxNo();
+      var r2 = noBtn.getBoundingClientRect();
+      popText('嘴硬 +1', r2.left + r2.width / 2, r2.top - 6, '#ffe600');
+    });
+  }
+
+  if(titleWrap){
+    titleWrap.addEventListener('click', function(e){
+      hop();
+      sfxPop();
+      var rect = titleWrap.getBoundingClientRect();
+      var x = e.clientX || (rect.left + rect.width / 2);
+      var y = e.clientY || (rect.top + rect.height / 2);
+      burst(x, y, 14, 0.72);
+    });
+  }
+
+  /* ================= 中文域名 punycode 显示 ================= */
+  var punyEl = $('#domainPuny');
+  if(punyEl){
+    try{
+      punyEl.textContent = 'IDN · ' + new URL('https://小翰呈.是.gay').hostname;
+    }catch(e){}
+  }
+})();
+</script>
+</body>
+</html>

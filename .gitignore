@@ -1,0 +1,7 @@
+# WorkBuddy 内部数据与本地测试产物
+.workbuddy/
+.qa/
+.shots/
+*.log
+Thumbs.db
+.DS_Store
